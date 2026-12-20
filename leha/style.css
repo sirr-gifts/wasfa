@@ -24,7 +24,7 @@ body{
 }
 
 .page{
-  padding:44px 14px 30px;
+  padding:44px 14px 104px;
   max-width:460px;
   margin:0 auto;
 }
@@ -93,7 +93,7 @@ body{
   gap:14px;
   text-align:center;
   overflow:hidden;
-  padding:44px 22px 26px;
+  padding:44px 22px 34px;
 }
 
 /* علامة الورقة اللي فوق */
